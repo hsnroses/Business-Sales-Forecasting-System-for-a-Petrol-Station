@@ -144,6 +144,18 @@ Specific technologies will be selected and refined during implementation. Curren
 | [\`notebooks/week3_pipeline.ipynb\`](https://github.com/hsnroses/Business-Sales-Forecasting-System-for-a-Petrol-Station/blob/main/notebooks/week3_pipeline.ipynb) | Executable data ingestion and preparation pipeline |
 | [\`docs/week4_data_quality_report.md\`](https://github.com/hsnroses/Business-Sales-Forecasting-System-for-a-Petrol-Station/blob/main/docs/week4_data_quality_report.md) | Week 4 data quality findings, dataset readiness decision, and unresolved actions |
 
+## Data Quality Gate (Week 4)
+
+Full report: [`docs/week4_data_quality_report.md`](https://github.com/hsnroses/Business-Sales-Forecasting-System-for-a-Petrol-Station/blob/main/docs/week4_data_quality_report.md).
+
+- **Decision:** GO WITH CONDITIONS. Kedai Mesra monthly total sales is suitable for initial historical analysis and prototype forecasting. Fuel sales remain conditional until the missing source data is investigated.
+- **Unresolved actions:**
+  - Confirm the missing May 2025 fuel records and three April 2026 fuel product amounts with the data owner.
+  - Reconcile the recorded RM0.20 difference between fuel product and pump totals for June 2025.
+  - Re-run data quality checks if corrected source data is received.
+  - Confirm permission before publishing or sharing confidential business data.
+  - Finalise the forecasting period and chronological train/test split before model evaluation.
+
 ## Weekly Progress
 
 | **Week** | **Focus** | **Deliverable** | **Status** |
