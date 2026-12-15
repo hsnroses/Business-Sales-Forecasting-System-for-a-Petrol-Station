@@ -75,7 +75,7 @@ The actual workbook structure, available attributes, data quality, and relations
 
 ## Requirements Summary
 
-Full details are documented in `docs/week2_requirements.md`.
+Full details are documented in [\`docs/week2_requirements.md\`](https://github.com/hsnroses/Business-Sales-Forecasting-System-for-a-Petrol-Station/blob/main/docs/week2_requirements.md).
 
 | **Type** | **IDs** | **Focus** |
 |---|---|---|
@@ -87,7 +87,7 @@ Full details are documented in `docs/week2_requirements.md`.
 
 ## Evaluation Plan
 
-The forecasting models will be evaluated using historical sales data and a suitable time-based validation approach. Full criteria will be documented in `docs/week2_evaluation_criteria.md`.
+The forecasting models will be evaluated using historical sales data and a suitable time-based validation approach. Full criteria will be documented in [\`docs/week2_evaluation_criteria.md\`](https://github.com/hsnroses/Business-Sales-Forecasting-System-for-a-Petrol-Station/blob/main/docs/week2_evaluation_criteria.md).
 
 | **Criterion** | **Metric** | **Purpose** |
 |---|---|---|
@@ -105,7 +105,7 @@ The V1 architecture will show the main data processing and forecasting workflow:
 
 **Sales Data → Data Ingestion → Data Inspection → Data Preparation → Data Validation → Prepared Monthly Sales Data → Forecasting Model → Forecast Results**
 
-The system will process fuel and Kedai Mesra sales data separately where their structures and meanings differ. Architecture decisions, trade-offs, and requirements traceability will be documented in `docs/week2_architecture_decisions.md`.
+The system will process fuel and Kedai Mesra sales data separately where their structures and meanings differ. Architecture decisions, trade-offs, and requirements traceability will be documented in [\`docs/week2_architecture_decisions.md\`](https://github.com/hsnroses/Business-Sales-Forecasting-System-for-a-Petrol-Station/blob/main/docs/week2_architecture_decisions.md).
 
 ## Technology Stack (Provisional)
 
@@ -133,16 +133,16 @@ Specific technologies will be selected and refined during implementation. Curren
 
 | **File** | **Description** |
 |---|---|
-| `docs/week1_project_scope.md` | Week 1 project scope and problem definition |
+| [\`docs/week1_project_scope.md\`](https://github.com/hsnroses/Business-Sales-Forecasting-System-for-a-Petrol-Station/blob/main/docs/week1_project_scope.md) | Week 1 project scope and problem definition |
 | `docs/week2_requirements.md` | Project framing, application scope, functional, non-functional, and Responsible AI requirements |
 | `docs/week2_evaluation_criteria.md` | Forecasting evaluation criteria and metrics |
 | `docs/week2_architecture_decisions.md` | Architecture decisions, trade-offs, and requirements traceability |
-| `docs/week2_architecture_v1.png` | Initial V1 conceptual architecture diagram |
-| `docs/week3_data_inventory.md` | Data sources, structure, access, and inspection evidence |
-| `docs/week3_pipeline_diagram.png` | Week 3 data pipeline architecture |
-| `docs/week3_pipeline_decisions.md` | Data pipeline decisions and justifications |
-| `notebooks/week3_pipeline.ipynb` | Executable data ingestion and preparation pipeline |
-| `docs/week4_data_quality_report.md` | Week 4 data quality findings, dataset readiness decision, and unresolved actions |
+| [\`docs/week2_system_architecture_v1.png\`](https://github.com/hsnroses/Business-Sales-Forecasting-System-for-a-Petrol-Station/blob/main/docs/week2_system_architecture_v1.png) | Initial V1 conceptual architecture diagram |
+| [\`docs/week3_data_inventory.md\`](https://github.com/hsnroses/Business-Sales-Forecasting-System-for-a-Petrol-Station/blob/main/docs/week3_data_inventory.md) | Data sources, structure, access, and inspection evidence |
+| [\`docs/week3_pipeline_diagram.png.png\`](https://github.com/hsnroses/Business-Sales-Forecasting-System-for-a-Petrol-Station/blob/main/docs/week3_pipeline_diagram.png.png) | Week 3 data pipeline architecture |
+| [\`docs/week3_pipeline_decisions.md\`](https://github.com/hsnroses/Business-Sales-Forecasting-System-for-a-Petrol-Station/blob/main/docs/week3_pipeline_decisions.md) | Data pipeline decisions and justifications |
+| [\`notebooks/week3_pipeline.ipynb\`](https://github.com/hsnroses/Business-Sales-Forecasting-System-for-a-Petrol-Station/blob/main/notebooks/week3_pipeline.ipynb) | Executable data ingestion and preparation pipeline |
+| [\`docs/week4_data_quality_report.md\`](https://github.com/hsnroses/Business-Sales-Forecasting-System-for-a-Petrol-Station/blob/main/docs/week4_data_quality_report.md) | Week 4 data quality findings, dataset readiness decision, and unresolved actions |
 
 ## Weekly Progress
 
