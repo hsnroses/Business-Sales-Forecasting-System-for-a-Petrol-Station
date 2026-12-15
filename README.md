@@ -142,6 +142,7 @@ Specific technologies will be selected and refined during implementation. Curren
 | `docs/week3_pipeline_diagram.png` | Week 3 data pipeline architecture |
 | `docs/week3_pipeline_decisions.md` | Data pipeline decisions and justifications |
 | `notebooks/week3_pipeline.ipynb` | Executable data ingestion and preparation pipeline |
+| `docs/week4_data_quality_report.md` | Week 4 data quality findings, dataset readiness decision, and unresolved actions |
 
 ## Weekly Progress
 
@@ -149,4 +150,5 @@ Specific technologies will be selected and refined during implementation. Curren
 |---|---|---|---|
 | W1 | Project scoping and GitHub setup | README and project scope | Complete |
 | W2 | Requirements, evaluation planning, and V1 architecture | Requirements, evaluation criteria, V1 architecture, ADR, and traceability matrix | Complete |
-| W3 | Data source selection, inspection, preparation, and pipeline implementation | Data inventory, prepared datasets, executable pipeline, manifest, and pipeline documentation | In progress |
+| W3 | Data source selection, inspection, preparation, and pipeline implementation | Data inventory, prepared datasets, executable pipeline, manifest, and pipeline documentation | Complete |
+| W4 | Data quality assessment and validation | Data quality report with GO WITH CONDITIONS decision and unresolved fuel-data actions | Complete |
