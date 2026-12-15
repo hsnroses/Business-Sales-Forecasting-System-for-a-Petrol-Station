@@ -134,9 +134,9 @@ Specific technologies will be selected and refined during implementation. Curren
 | **File** | **Description** |
 |---|---|
 | [\`docs/week1_project_scope.md\`](https://github.com/hsnroses/Business-Sales-Forecasting-System-for-a-Petrol-Station/blob/main/docs/week1_project_scope.md) | Week 1 project scope and problem definition |
-| `docs/week2_requirements.md` | Project framing, application scope, functional, non-functional, and Responsible AI requirements |
-| `docs/week2_evaluation_criteria.md` | Forecasting evaluation criteria and metrics |
-| `docs/week2_architecture_decisions.md` | Architecture decisions, trade-offs, and requirements traceability |
+| [docs/week2_requirements.md](https://github.com/hsnroses/Business-Sales-Forecasting-System-for-a-Petrol-Station/blob/main/docs/week2_requirements.md) | Project framing, application scope, functional, non-functional, and Responsible AI requirements |
+| [docs/week2_evaluation_criteria.md](https://github.com/hsnroses/Business-Sales-Forecasting-System-for-a-Petrol-Station/blob/main/docs/week2_evaluation_criteria.md) | Forecasting evaluation criteria and metrics |
+| [docs/week2_architecture_decisions.md](https://github.com/hsnroses/Business-Sales-Forecasting-System-for-a-Petrol-Station/blob/main/docs/week2_architecture_decisions.md) | Architecture decisions, trade-offs, and requirements traceability |
 | [\`docs/week2_system_architecture_v1.png\`](https://github.com/hsnroses/Business-Sales-Forecasting-System-for-a-Petrol-Station/blob/main/docs/week2_system_architecture_v1.png) | Initial V1 conceptual architecture diagram |
 | [\`docs/week3_data_inventory.md\`](https://github.com/hsnroses/Business-Sales-Forecasting-System-for-a-Petrol-Station/blob/main/docs/week3_data_inventory.md) | Data sources, structure, access, and inspection evidence |
 | [\`docs/week3_pipeline_diagram.png.png\`](https://github.com/hsnroses/Business-Sales-Forecasting-System-for-a-Petrol-Station/blob/main/docs/week3_pipeline_diagram.png.png) | Week 3 data pipeline architecture |
