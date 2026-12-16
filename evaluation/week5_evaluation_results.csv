@@ -1,0 +1,7 @@
+Category,Model,MAE_RM,RMSE_RM,MAPE_Percent,Average_Execution_Time_Seconds,Selection
+Fuel Sales,Naive,443178.38,561838.76,18.81,0.00,Selected
+Fuel Sales,Linear Regression,568094.04,668763.86,20.79,0.01,Not selected
+Fuel Sales,Random Forest,455448.49,528333.26,18.01,0.14,Not selected
+Kedai Mesra Sales,Naive,36852.50,46827.30,14.32,0.00,Not selected
+Kedai Mesra Sales,Linear Regression,22529.22,32794.26,8.17,0.00,Selected
+Kedai Mesra Sales,Random Forest,26927.07,35174.76,10.25,0.14,Not selected
