@@ -1,0 +1,30 @@
+{
+  "version": "1.0",
+  "project": "Business Sales Forecasting System for a Petrol Station",
+  "forecast_settings": {
+    "forecast_horizon": 1,
+    "frequency": "monthly",
+    "target_column": "Actual_RM"
+  },
+  "models": {
+    "Fuel Sales": {
+      "selected_model": "Naive",
+      "description": "Uses the previous month's actual sales to forecast the next month."
+    },
+    "Kedai Mesra Sales": {
+      "selected_model": "Linear Regression",
+      "description": "Uses Month_Number and Month_Of_Year as forecasting features."
+    }
+  },
+  "validation": {
+    "reject_missing_values": true,
+    "reject_negative_sales": true,
+    "reject_duplicate_months": true,
+    "require_consecutive_months": true,
+    "require_month_start_dates": true
+  },
+  "output": {
+    "currency": "MYR",
+    "decimal_places": 2
+  }
+}

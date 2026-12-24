@@ -1,0 +1,3 @@
+status,category,model,forecast_month,predicted_sales_rm,currency,historical_records,execution_time_seconds
+PASS,Fuel Sales,Naive,2026-11-01,3193763.81,MYR,60,0.002022
+PASS,Kedai Mesra Sales,Linear Regression,2026-11-01,255452.0,MYR,60,0.002191

@@ -1,0 +1,4 @@
+Test,Status,Message
+NaN prediction,PASS,Prediction is not a finite number.
+Infinite prediction,PASS,Prediction is not a finite number.
+Negative prediction,PASS,Negative prediction is not allowed.

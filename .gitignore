@@ -1,0 +1,9 @@
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Private petrol station dataset
+data/raw/petrol_station_forecasting_data.xlsx

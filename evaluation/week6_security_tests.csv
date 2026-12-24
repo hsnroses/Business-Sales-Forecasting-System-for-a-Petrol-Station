@@ -1,0 +1,7 @@
+Test,Status,Message
+Empty DataFrame,PASS,Input data cannot be empty.
+Missing required column,PASS,Missing required columns.
+Invalid date format,PASS,Missing or invalid values detected.
+Non-numeric sales,PASS,Missing or invalid values detected.
+Infinite sales,PASS,Sales values must be finite.
+Invalid date format (not month start),PASS,Dates must represent the first day of each month.

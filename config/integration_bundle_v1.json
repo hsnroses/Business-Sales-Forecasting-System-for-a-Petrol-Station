@@ -1,0 +1,31 @@
+{
+  "bundle_id": "petrol_station_forecasting_v1",
+  "version": "1.0",
+  "service": {
+    "name": "Petrol Station Sales Forecasting Service",
+    "entry_point": "src/ai_service.py",
+    "function": "forecast_sales"
+  },
+  "configuration": {
+    "file": "config/integration_configs_v1.json",
+    "version": "1.0"
+  },
+  "data": {
+    "fuel_file": "data/raw/petrol_station_forecasting_data.xlsx",
+    "fuel_sheet": "Fuel_Product",
+    "kedai_sheet": "Kedai_Mesra_Sales"
+  },
+  "forecasting": {
+    "frequency": "monthly",
+    "horizon": 1,
+    "categories": [
+      "Fuel Sales",
+      "Kedai Mesra Sales"
+    ]
+  },
+  "security": {
+    "input_validation": true,
+    "output_validation": true,
+    "reject_invalid_inputs": true
+  }
+}

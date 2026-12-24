@@ -1,0 +1,3 @@
+Category,Model,Forecast Month,Predicted Sales (RM),Status
+Fuel Sales,Naive,2026-11-01,3193763.81,PASS
+Kedai Mesra Sales,Linear Regression,2026-11-01,255452.0,PASS

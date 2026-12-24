@@ -1,0 +1,7 @@
+Test,Status,Message
+Valid input,PASS,Input accepted.
+Missing sales value,PASS,Missing or invalid values detected.
+Negative sales,PASS,Negative sales values are not allowed.
+Duplicate months,PASS,Duplicate monthly records detected.
+Missing month,PASS,Monthly records must be consecutive.
+Invalid category,PASS,Invalid sales category.
