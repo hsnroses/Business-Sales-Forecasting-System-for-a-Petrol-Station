@@ -57,21 +57,14 @@ Petrol station operators and management, with a focus on understanding historica
 
 The primary data source is a petrol station sales dataset, subject to appropriate access permission.
 
-The Excel workbook contains the following sheets:
+The cleaned owner-provided workbook used by the current forecasting implementation contains two sheets:
 
-- `Fuel_Product` — Fuel product sales records
-- `Fuel_Pump` — Fuel pump sales records
-- `Royalty_Category` — Kedai Mesra category-level records
-- `Royalty_Summary` — Royalty-related summary records
-- `Check_Fuel` — Supporting fuel data checks
-- `Check_Royalty` — Supporting royalty data checks
+- `Fuel_Product` — Monthly fuel product sales records, including transactions, volume, and sales amount.
+- `Kedai_Mesra_Sales` — Monthly Kedai Mesra sales totals and related sales fields.
 
-Additional public datasets may be used for supplementary testing:
+The forecasting workflow uses 60 monthly observations from November 2021 to October 2026. Fuel sales are aggregated by month from `Amount_RM`; Kedai Mesra forecasting uses `Total_Sales_RM`.
 
-- [UCI Online Retail Dataset](https://archive.ics.uci.edu/dataset/352/online+retail)
-- [Sample Superstore Dataset](https://www.kaggle.com/datasets?search=sample+superstore)
-
-The actual workbook structure, available attributes, data quality, and relationships between sheets will be verified during data inspection before implementation.
+The owner-provided workbook is kept locally and excluded from the public Git repository. Only appropriate processed outputs, code, configuration, evaluation results, and documentation are tracked.
 
 ## Requirements Summary
 
@@ -149,12 +142,8 @@ Specific technologies will be selected and refined during implementation. Curren
 Full report: [`docs/week4_data_quality_report.md`](https://github.com/hsnroses/Business-Sales-Forecasting-System-for-a-Petrol-Station/blob/main/docs/week4_data_quality_report.md).
 
 - **Decision:** GO WITH CONDITIONS. Kedai Mesra monthly total sales is suitable for initial historical analysis and prototype forecasting. Fuel sales remain conditional until the missing source data is investigated.
-- **Unresolved actions:**
-  - Confirm the missing May 2025 fuel records and three April 2026 fuel product amounts with the data owner.
-  - Reconcile the recorded RM0.20 difference between fuel product and pump totals for June 2025.
-  - Re-run data quality checks if corrected source data is received.
-  - Confirm permission before publishing or sharing confidential business data.
-  - Finalise the forecasting period and chronological train/test split before model evaluation.
+- **Historical follow-up:** The initial Week 4 checks identified fuel-data issues in the earlier workbook. The later owner-provided cleaned workbook was inspected and used for the Week 5 and Week 6 workflow, with 60 consecutive monthly observations from November 2021 to October 2026 for both forecasting categories.
+- **Data protection:** The owner-provided workbook remains local and is excluded from the public repository.
 
 ## Week 5 — Model Selection
 
@@ -191,6 +180,61 @@ The Week 5 model-selection experiment compares three forecasting candidates usin
 
 The ten-month test period is limited, especially for Fuel Sales where absolute forecast errors remain high. Results are an initial prototype comparison and do not guarantee future sales. Forecasts are estimates and are not automated purchasing instructions.
 
+## Week 6 — AI Integration and Testing
+
+Week 6 integrated the selected Week 5 models into a reusable Python forecasting service.
+
+- **Service:** `src/ai_service.py` provides the `forecast_sales` function for both sales categories.
+- **Selected models:** Naive Forecasting for Fuel Sales and Linear Regression for Kedai Mesra Sales.
+- **Configuration:** JSON files define the selected models, forecast horizon, validation settings, dataset sheet names, and service entry point.
+- **Forecast horizon:** One month ahead, using 60 historical monthly records per category.
+- **Input validation:** Checks required columns, missing or invalid values, non-finite and negative sales, duplicate months, month-start dates, and consecutive monthly periods.
+- **Output validation:** Rejects non-finite or negative predictions.
+- **Implementation note:** The service implements the same Linear Regression features selected in Week 5 using NumPy least squares. This avoids a Windows compiled-extension loading issue while retaining the model's linear least-squares calculation.
+
+### Week 6 integration results
+
+The integrated service successfully generated the following November 2026 forecasts:
+
+| Category | Selected Model | Forecast (RM) | Historical Records | Status |
+|---|---|---:|---:|---|
+| Fuel Sales | Naive | 3,193,763.81 | 60 | PASS |
+| Kedai Mesra Sales | Linear Regression | 255,452.00 | 60 | PASS |
+
+These are forecasts, not observed November 2026 sales. They have not yet been compared with November actuals.
+
+### Week 6 test results
+
+| Test Category | Passed | Failed |
+|---|---:|---:|
+| Input validation | 6 | 0 |
+| Output validation | 3 | 0 |
+| Security tests | 6 | 0 |
+| Integration tests | 2 | 0 |
+| **Total** | **17** | **0** |
+
+All 17 recorded tests passed.
+
+### Week 6 artefacts
+
+| File | Description |
+|---|---|
+| `src/ai_service.py` | Reusable forecasting service with input and output validation |
+| `config/integration_configs_v1.json` | Forecast settings, selected models, and validation configuration |
+| `config/integration_bundle_v1.json` | Integration bundle metadata, data sources, and service entry point |
+| `evaluation/week6_validation_tests.py` | Input validation test runner |
+| `evaluation/week6_validation_results.csv` | Input validation test results |
+| `evaluation/week6_output_validation_tests.py` | Output validation test runner |
+| `evaluation/week6_output_validation_results.csv` | Output validation test results |
+| `evaluation/week6_security_test_runner.py` | Security-focused input test runner |
+| `evaluation/week6_security_tests.csv` | Security test results |
+| `evaluation/week6_integration_test.py` | Integration test using the cleaned owner-provided workbook |
+| `evaluation/week6_integration_results.csv` | Integration test forecast results |
+| `notebooks/week6_ai_integration.ipynb` | Notebook demonstrating configuration loading, dataset integration, forecasting, output checks, and result export |
+| `docs/week6_integration_report.md` | Week 6 implementation and testing report |
+
+The service performs deterministic forecasts from the supplied historical data. It does not currently provide continuous model monitoring, automatic retraining, automatic deployment, or automated business decisions.
+
 ## Weekly Progress
 
 | **Week** | **Focus** | **Deliverable** | **Status** |
@@ -200,3 +244,4 @@ The ten-month test period is limited, especially for Fuel Sales where absolute f
 | W3 | Data source selection, inspection, preparation, and pipeline implementation | Data inventory, prepared datasets, executable pipeline, manifest, and pipeline documentation | Complete |
 | W4 | Data quality assessment and validation | Data quality report with GO WITH CONDITIONS decision and unresolved fuel-data actions | Complete |
 | W5 | Model selection and forecasting evaluation | Model Selection Decision Record, evaluation results, and model-selection notebook; Naive selected for Fuel Sales and Linear Regression for Kedai Mesra Sales | Complete |
+| W6 | AI integration, validation, security testing, and integration testing | Reusable forecasting service, JSON configuration, integration notebook, integration report, and 17 passing tests | Complete |
