@@ -1,0 +1,5 @@
+category,model,version,mae_rm,rmse_rm,mape_percent,average_execution_time_seconds
+Fuel Sales,Naive,V1,443178.38,561838.76,18.81,0.001543
+Fuel Sales,Naive,V2,443178.38,561838.76,18.81,0.002763
+Kedai Mesra Sales,Linear Regression,V1,22529.22,32794.26,8.17,0.002107
+Kedai Mesra Sales,Linear Regression,V2,22529.22,32794.26,8.17,0.003299

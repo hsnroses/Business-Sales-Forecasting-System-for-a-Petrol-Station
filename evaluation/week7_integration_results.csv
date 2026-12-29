@@ -1,0 +1,10 @@
+test,status
+Valid input accepted,PASS
+Original Naive forecast preserved,PASS
+Previous actual retrieved correctly,PASS
+Unsorted records handled correctly,PASS
+Empty input rejected,PASS
+Missing column rejected,PASS
+Negative sales rejected,PASS
+Duplicate months rejected,PASS
+Invalid category rejected,PASS

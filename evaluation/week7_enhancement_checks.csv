@@ -1,0 +1,11 @@
+check,status
+Fuel Sales - V1/V2 forecast preserved,PASS
+Fuel Sales - Previous actual correct,PASS
+Fuel Sales - Difference calculation,PASS
+Fuel Sales - Percentage calculation,PASS
+Kedai Mesra Sales - V1/V2 forecast preserved,PASS
+Kedai Mesra Sales - Previous actual correct,PASS
+Kedai Mesra Sales - Difference calculation,PASS
+Kedai Mesra Sales - Percentage calculation,PASS
+Zero previous actual - no division error,PASS
+Zero previous actual - trend handled,PASS
