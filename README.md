@@ -244,7 +244,8 @@ The service performs deterministic forecasts from the supplied historical data. 
 | W3 | Data source selection, inspection, preparation, and pipeline implementation | Data inventory, prepared datasets, executable pipeline, manifest, and pipeline documentation | Complete |
 | W4 | Data quality assessment and validation | Data quality report with GO WITH CONDITIONS decision and unresolved fuel-data actions | Complete |
 | W5 | Model selection and forecasting evaluation | Model Selection Decision Record, evaluation results, and model-selection notebook; Naive selected for Fuel Sales and Linear Regression for Kedai Mesra Sales | Complete |
-| W6 | AI integration, validation, security testing, and integration testing | Reusable forecasting service, JSON configuration, integration notebook, integration report, and 17 passing tests | Complete |\n| W7 | Explainable forecast output enhancement and V1–V2 evaluation | V2 forecasting service, V2 bundle, explanation checks, integration tests, matched forecast comparison, and report | Complete |
+| W6 | AI integration, validation, security testing, and integration testing | Reusable forecasting service, JSON configuration, integration notebook, integration report, and 17 passing tests | Complete |
+| W7 | Explainable forecast output enhancement and V1–V2 evaluation | V2 service and configuration, forecast explanations, 10/10 enhancement checks, 9/9 integration tests, 20 matched V1–V2 forecasts with identical prediction values, evaluation scripts and CSV results, and Week 7 report | Complete |
 
 
 ## Week 7 — Explainable Forecast Output Enhancement
