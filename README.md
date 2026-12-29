@@ -244,4 +244,41 @@ The service performs deterministic forecasts from the supplied historical data. 
 | W3 | Data source selection, inspection, preparation, and pipeline implementation | Data inventory, prepared datasets, executable pipeline, manifest, and pipeline documentation | Complete |
 | W4 | Data quality assessment and validation | Data quality report with GO WITH CONDITIONS decision and unresolved fuel-data actions | Complete |
 | W5 | Model selection and forecasting evaluation | Model Selection Decision Record, evaluation results, and model-selection notebook; Naive selected for Fuel Sales and Linear Regression for Kedai Mesra Sales | Complete |
-| W6 | AI integration, validation, security testing, and integration testing | Reusable forecasting service, JSON configuration, integration notebook, integration report, and 17 passing tests | Complete |
+| W6 | AI integration, validation, security testing, and integration testing | Reusable forecasting service, JSON configuration, integration notebook, integration report, and 17 passing tests | Complete |\n| W7 | Explainable forecast output enhancement and V1–V2 evaluation | V2 forecasting service, V2 bundle, explanation checks, integration tests, matched forecast comparison, and report | Complete |
+
+
+## Week 7 — Explainable Forecast Output Enhancement
+
+Week 7 adds an explainability layer to the V1 forecasting service. The selected models and original forecast values remain unchanged.
+
+- **V2 service:** `src/ai_service_v2.py` calls the V1 service and adds previous-month actual sales, forecast difference, percentage change, trend, and a short explanation.
+- **V2 bundle:** `config/week7_v2_bundle.json` defines the V2 service entry point while reusing the V1 model configuration.
+- **Zero-value handling:** Percentage change is returned as null when previous actual sales are zero, avoiding division by zero.
+- **Selected models:** Naive Forecasting for Fuel Sales and Linear Regression for Kedai Mesra Sales.
+
+### Week 7 test and evaluation results
+
+| Test / Evaluation | Result |
+|---|---:|
+| Enhancement checks | 10/10 passed |
+| Integration and validation tests | 9/9 passed |
+| Matched V1–V2 forecasts | 20 |
+| Forecast values preserved | Yes, all identical |
+
+The matched V1 and V2 evaluation used the original expanding-window, one-month-ahead test period from January to October 2026.
+
+| Category | Model | MAE (RM) | RMSE (RM) | MAPE |
+|---|---|---:|---:|---:|
+| Fuel Sales | Naive | 443,178.38 | 561,838.76 | 18.81% |
+| Kedai Mesra Sales | Linear Regression | 22,529.22 | 32,794.26 | 8.17% |
+
+The V2 enhancement adds context to forecast outputs without changing the original predictions or accuracy. It introduces a small execution-time overhead due to the additional calculations.
+
+### Week 7 artefacts
+
+| File | Description |
+|---|---|
+| `src/ai_service_v2.py` | V2 explainable forecasting service |
+| `config/week7_v2_bundle.json` | V2 integration bundle |
+| `docs/week7_v2_report.md` | Week 7 implementation, testing, and evaluation report |
+
